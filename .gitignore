@@ -1,3 +1,6 @@
 node_modules
 dist
 *.backup
+src-backup-*
+*README.txt
+dandelion-source.md
